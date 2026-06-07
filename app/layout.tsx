@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://erzurumpeyzaj.com"),
+
   title:
     "Erzurum Peyzaj | Profesyonel Mezar Temizliği, Bahçe Bakımı ve Ağaç Dikimi",
 
@@ -38,12 +40,18 @@ export const metadata: Metadata = {
     follow: true,
   },
 
+  alternates: {
+    canonical: "https://erzurumpeyzaj.com",
+  },
+
   openGraph: {
     title:
       "Erzurum Peyzaj | Mezar Bakımı, Bahçe Düzenleme ve Temizlik Hizmetleri",
 
     description:
       "Sevdiklerinizin hatırasına özenle bakıyoruz. Erzurum ve çevresinde mezar temizliği, çiçeklendirme, ağaç dikimi ve peyzaj hizmetleri.",
+
+    url: "https://erzurumpeyzaj.com",
 
     type: "website",
 
@@ -53,7 +61,7 @@ export const metadata: Metadata = {
 
     images: [
       {
-        url: "/og-image.png",
+        url: "https://erzurumpeyzaj.com/og-image.png",
         width: 1200,
         height: 630,
         alt: "Erzurum Peyzaj",
@@ -67,11 +75,13 @@ export const metadata: Metadata = {
       "Erzurum Peyzaj | Profesyonel Bakım ve Temizlik Hizmetleri",
     description:
       "Mezar bakımı, bahçe düzenleme, ağaç dikimi ve temizlik hizmetleri.",
-    images: ["/og-image.png"],
+    images: ["https://erzurumpeyzaj.com/og-image.png"],
   },
 
   icons: {
     icon: "/favicon.ico",
+    shortcut: "/favicon.ico",
+    apple: "/favicon.ico",
   },
 };
 
